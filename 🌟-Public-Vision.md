@@ -1,7 +1,0 @@
-Laravel Page Builder was born from a simple belief: building pages in Laravel should be powerful, fast, and joyful. Too many platforms complicate what could be simple. Instead, we want to bring the elegance of Laravel to page building, mixing not only visual creation but also smart caching, flexibility to work with SQL or MongoDB, and even API-first capabilities through iPaaS integrations.
-
-As a long-time Laravel lover, I created this project as both a gift back to the community and as a stage to share my skills openly. Laravel gave me countless opportunities, knowledge, and growth. This Page Builder is my way of saying thank you — a free, open-source tool that anyone can use, extend, and improve.
-
-The future is even brighter: while the core will always remain open and free, we’re also building a refined, professional-grade paid edition for those who want enterprise features and long-term support. In this way, the project can stay sustainable and continue to grow with the community that makes it possible.
-
-At its heart, this project is about gratitude, simplicity, and empowerment. Gratitude for the Laravel ecosystem, simplicity in how we design and build, and empowerment for every developer who wants to bring ideas to life without limits.
