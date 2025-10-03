@@ -10,7 +10,7 @@ Deliverables
 * Repos created: laravel-page-builder (core), page-builder-ui (npm package), example-app.
 * License and governance docs. Suggest MIT for npm and AGPL or MIT for Laravel core.
 * ADRs for storage abstraction, caching strategy, frontend stack, and rendering pipeline.
-* Minimal Laravel 12 skeleton with PHP 8.3, Pest tests, Docker dev setup, CI on GitHub Actions.
+* Minimal Laravel 12 skeleton with PHP 8.3, PHPUnit tests, Docker dev setup, CI on GitHub Actions.
 
 Acceptance
 
