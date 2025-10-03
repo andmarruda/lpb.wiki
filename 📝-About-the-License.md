@@ -1,0 +1,5 @@
+We chose the MIT License because it represents everything we believe in: freedom, openness, and trust. It’s one of the most widely accepted and respected licenses in the open-source world, making it easy for anyone to adopt, use, and even build commercial projects on top of this work.
+
+Our vision is simple: the open-source edition of Laravel Page Builder is for everyone. Whether you’re a student learning, a freelancer hustling, or a company building something big, you’re free to use it. All we ask in return is a small gesture of respect — keep the credits, don’t remove the authors, and remember where this package came from.
+
+That’s the spirit of MIT: use it, improve it, share it, but never forget the community and people who made it possible. By honoring this license, you’re not just following rules — you’re joining a tradition of developers who give back, who share knowledge, and who believe that software is stronger when it’s open.
