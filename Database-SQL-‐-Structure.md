@@ -2,19 +2,11 @@
 
 dbdiagram.io
 
-// =====================================================
-// ENUMS
-// =====================================================
-
 Enum status_type {
   draft
   published
   archived
 }
-
-// =====================================================
-// TABELAS
-// =====================================================
 
 Table lpb_global_settings {
   id         integer [pk]
@@ -49,9 +41,6 @@ Table lpb_metatags {
   created_at  timestamp
   updated_at  timestamp
 
-  // dbdiagram não suporta CHECK diretamente. Mantido como nota.
-  Note: 'CHECK ((name IS NOT NULL) <> (property IS NOT NULL))'
-
   indexes {
     (lpb_page_id, name)     [unique, name: "uq_page_name"]
     (lpb_page_id, property) [unique, name: "uq_page_property"]
@@ -68,9 +57,6 @@ Table lpb_page_widgets {
   lpb_page_id  uuid
   created_at   timestamp
   updated_at   timestamp
-
-  // dbdiagram não suporta CHECK diretamente. Mantido como nota.
-  Note: 'CHECK (position_x >= 0) AND CHECK (position_y >= 0)'
 
   indexes {
     (child_id) [name: "idx_widgets_child"]
@@ -91,19 +77,9 @@ Table lpb_page_widgets_settings {
   }
 }
 
-// =====================================================
-// RELACIONAMENTOS
-// =====================================================
-
-// lpb_metatags.lpb_page_id -> lpb_pages.id (on delete cascade)
 Ref: lpb_metatags.lpb_page_id > lpb_pages.id [delete: cascade]
-
-// lpb_page_widgets.lpb_page_id -> lpb_pages.id (on delete cascade)
 Ref: lpb_page_widgets.lpb_page_id > lpb_pages.id [delete: cascade]
-
-// self reference em lpb_page_widgets.child_id -> lpb_page_widgets.id (on delete set null)
 Ref: lpb_page_widgets.child_id > lpb_page_widgets.id [delete: set null]
-
-// lpb_page_widgets_settings.lpb_page_widget_id -> lpb_page_widgets.id (on delete cascade)
 Ref: lpb_page_widgets_settings.lpb_page_widget_id > lpb_page_widgets.id [delete: cascade]
+
 
