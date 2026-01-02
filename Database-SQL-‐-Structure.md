@@ -52,14 +52,14 @@ Table lpb_page_widgets {
   id           integer [pk]
   position_x   integer
   position_y   integer
-  child_id     integer
+  parent_id     integer
   widget       string
   lpb_page_id  uuid
   created_at   timestamp
   updated_at   timestamp
 
   indexes {
-    (child_id) [name: "idx_widgets_child"]
+    (parent_id) [name: "idx_widgets_child"]
   }
 }
 
@@ -79,7 +79,7 @@ Table lpb_page_widgets_settings {
 
 Ref: lpb_metatags.lpb_page_id > lpb_pages.id [delete: cascade]
 Ref: lpb_page_widgets.lpb_page_id > lpb_pages.id [delete: cascade]
-Ref: lpb_page_widgets.child_id > lpb_page_widgets.id [delete: set null]
+Ref: lpb_page_widgets.parent_id > lpb_page_widgets.id [delete: set null]
 Ref: lpb_page_widgets_settings.lpb_page_widget_id > lpb_page_widgets.id [delete: cascade]
 
 
