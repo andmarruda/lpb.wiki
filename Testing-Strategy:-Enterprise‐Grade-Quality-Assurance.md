@@ -439,6 +439,8 @@ The test suite provides confidence for rapid iteration while maintaining product
 
 ---
 
-**Author**: Anderson Arruda, Technical Lead
+**Author**: Anderson Arruda
+
 **Last Updated**: December 2026
+
 **Version**: 1.0.0
