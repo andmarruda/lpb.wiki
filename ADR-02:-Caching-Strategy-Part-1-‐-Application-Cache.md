@@ -1,4 +1,4 @@
-# ADR 0002: Caching Strategy Part 1 - Application Cache
+# ADR 02: Caching Strategy Part 1 - Application Cache
 
 **Status**: Accepted
 
